@@ -197,6 +197,8 @@ By completing this experiment, you've learned:
 **Student:** Madani Hamdi  
 **UID:** 24BCY0005  
 **Experiment:** 8B
+**Mail:** almadany235@gmail.com
+
 
 ---
 
